@@ -47,7 +47,7 @@ export const NextWord: React.FC<Props> = ({ prompt, candidates, pick, dur, note 
             transform: `translateY(${(1 - fly) * 300}px) scale(${1 + (1 - fly) * 0.3})`,
           }}
         >
-          {fly > 0.02 ? ` ${word}` : ''}
+          {fly > 0.02 ? `\u00A0${word}` : ''}
         </span>
         <span style={{ color: C.cyan, opacity: Math.floor(t * 2.5) % 2 ? 1 : 0 }}>▌</span>
       </div>

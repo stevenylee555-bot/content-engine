@@ -18,10 +18,10 @@ export const Skit: React.FC<VideoProps> = (props) => {
     <Frame props={props}>
       <Visuals beats={props.beats} />
       <Captions words={words} color={speaker === 'glitch' ? C.yellow : C.pink} />
-      <div style={{ position: 'absolute', left: 30, top: 1330, transform: `scale(${lean('glitch')})`, transformOrigin: 'bottom center' }}>
+      <div style={{ position: 'absolute', left: 100, top: 1330, transform: `scale(${lean('glitch')})`, transformOrigin: 'bottom center' }}>
         <Character who="glitch" pose={speaker === 'glitch' ? beat?.pose ?? 'idle' : 'idle'} talking={talking && speaker === 'glitch'} size={320} poseFrom={poseFrom} />
       </div>
-      <div style={{ position: 'absolute', right: 60, top: 1400, transform: `scale(${lean('dot')})`, transformOrigin: 'bottom center' }}>
+      <div style={{ position: 'absolute', right: 110, top: 1400, transform: `scale(${lean('dot')})`, transformOrigin: 'bottom center' }}>
         <Character who="dot" pose={speaker === 'dot' ? beat?.pose ?? 'idle' : 'idle'} talking={talking && speaker === 'dot'} size={260} poseFrom={poseFrom} flip />
       </div>
     </Frame>

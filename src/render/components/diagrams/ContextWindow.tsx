@@ -5,7 +5,7 @@ import { Stage } from './Tokens';
 
 type Props = { words: string[]; size: number; dur: number; note?: string };
 
-const ROW = 104; // px per message row
+const ROW = 116; // px per message row
 
 /**
  * A chat that keeps growing. A glowing frame marks the context window: the last `size`
@@ -24,15 +24,15 @@ export const ContextWindow: React.FC<Props> = ({ words, size, dur, note }) => {
   const shown = Math.min(n, whole + (whole < n ? frac : 0));
   // Scroll so the newest message sits at the bottom of the frame.
   const offset = Math.max(0, shown - size) * ROW;
-  const frameTop = 560 - size * ROW; // the window's top edge inside the stage
+  const frameTop = 660 - size * ROW; // the window's top edge inside the stage
 
   return (
     <Stage note={note}>
-      <div style={{ position: 'relative', width: 920, height: 600 }}>
+      <div style={{ position: 'relative', width: 920, height: 720 }}>
         {/* messages */}
-        <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: 600, overflow: 'hidden' }}>
+        <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: 720, overflow: 'hidden' }}>
           {words.slice(0, Math.ceil(shown)).map((w, i) => {
-            const y = 560 - (Math.min(shown, n) - i) * ROW + (i === whole ? (1 - frac) * 40 : 0) + (offset ? 0 : 0);
+            const y = 660 - (Math.min(shown, n) - i) * ROW + (i === whole ? (1 - frac) * 40 : 0) + (offset ? 0 : 0);
             const outside = y < frameTop - 10;
             const appear = i < whole ? 1 : frac;
             const left = i % 2 === 0;
@@ -51,7 +51,7 @@ export const ContextWindow: React.FC<Props> = ({ words, size, dur, note }) => {
                   color: left ? C.ink : '#0D0F24',
                   fontFamily: FONT,
                   fontWeight: 800,
-                  fontSize: 46,
+                  fontSize: 52,
                   whiteSpace: 'nowrap',
                   opacity: appear * (outside ? 0.22 : 1),
                   filter: outside ? 'blur(4px)' : 'none',
