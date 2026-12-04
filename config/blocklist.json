@@ -1,0 +1,6 @@
+{
+  "_note": "Names, brands and characters that may not appear in any script, caption or lyric (hard rule 1). Case-insensitive whole-word match. Extend freely.",
+  "people": ["Sam Altman", "Elon Musk", "Dario Amodei", "Mark Zuckerberg", "Sundar Pichai", "Jensen Huang", "Taylor Swift", "MrBeast", "Satya Nadella", "Demis Hassabis"],
+  "characters": ["Mickey Mouse", "Pikachu", "SpongeBob", "Wall-E", "R2-D2", "C-3PO", "Terminator", "HAL 9000", "Optimus Prime", "Baymax"],
+  "brands_in_visuals": ["ChatGPT", "Gemini", "Copilot", "Grok"]
+}

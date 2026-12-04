@@ -1,0 +1,9 @@
+{
+  "_note": "Fixed vocabulary. Adding a tag is a reviewed change with a back-fill of old videos.",
+  "treatment": ["explainer", "song", "skit"],
+  "hook": ["contrarian-claim", "question", "visual-surprise", "character-mistake"],
+  "topic": ["tokens", "next-word-prediction", "context-window", "temperature", "hallucination", "embeddings"],
+  "length": ["under-30s", "30-60s", "60-90s", "long-form"],
+  "voice": ["kokoro-am_puck", "kokoro-af_heart", "kokoro-af_bella", "none"],
+  "character": ["glitch", "glitch-and-dot"]
+}

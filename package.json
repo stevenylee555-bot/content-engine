@@ -1,0 +1,40 @@
+{
+  "name": "content-engine",
+  "version": "1.0.0",
+  "description": "AI education videos fronted by an original character, with a results database",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "render": "tsx src/cli/render.ts",
+    "render:samples": "tsx src/cli/render.ts content/scripts/tokens-explainer.json --frames && tsx src/cli/render.ts content/scripts/next-word-song.json --frames && tsx src/cli/render.ts content/scripts/context-window-skit.json --frames",
+    "studio": "remotion studio src/render/index.ts",
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "data": "tsx src/cli/data.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.548",
+    "@remotion/cli": "^4.0.548",
+    "@remotion/media-utils": "^4.0.548",
+    "@remotion/renderer": "^4.0.548",
+    "better-sqlite3": "^13.2.0",
+    "js-tiktoken": "^1.0.21",
+    "kokoro-js": "^1.2.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.548"
+  },
+  "private": true
+}

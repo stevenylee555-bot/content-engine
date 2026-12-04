@@ -1,0 +1,12 @@
+{
+  "brands": [
+    {
+      "id": "glitch",
+      "name": "Glitch Explains AI (working name)",
+      "character": "glitch",
+      "platforms": ["tiktok", "youtube", "instagram"],
+      "status": "active",
+      "voices": { "glitch": "am_puck", "dot": "af_heart" }
+    }
+  ]
+}

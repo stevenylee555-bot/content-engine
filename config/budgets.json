@@ -1,0 +1,7 @@
+{
+  "currency": "USD",
+  "daily_generation_cap": 10,
+  "per_bet_cap": 30,
+  "per_agent_run_token_cap": 200000,
+  "monthly_ceiling": 350
+}

@@ -1,0 +1,11 @@
+{
+  "_checked": "2026-12-04 against platform.claude.com/docs/en/about-claude/models/overview",
+  "draft": "claude-haiku-5-5",
+  "tagging": "claude-haiku-5-5",
+  "checks": "claude-haiku-5-5",
+  "final_script": "claude-sonnet-5-5",
+  "fact_check": "claude-sonnet-5-5",
+  "portfolio_memo": "claude-opus-5-5",
+  "voice": { "provider": "kokoro", "model": "onnx-community/Kokoro-82M-v1.0-ONNX", "dtype": "q8" },
+  "tokenizer_for_visuals": "o200k_base"
+}
