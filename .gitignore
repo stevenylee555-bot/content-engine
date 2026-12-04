@@ -1,7 +1,7 @@
 node_modules/
-out/
+/out/
 *.db
 .env
-scratch/
+/scratch/
 public/audio/
-data/
+/data/
