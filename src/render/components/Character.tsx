@@ -47,8 +47,8 @@ const Glitch: React.FC<Props> = ({ pose = 'idle', talking, size = 380, poseFrom 
   const target = {
     idle: [20, -20],
     point: [20, -120],
-    shrug: [-60, 60],
-    shocked: [-140, 140],
+    shrug: [95, -95],
+    shocked: [118, -118],
     proud: [60, -60],
   }[pose];
   const la = interpolate(k, [0, 1], [20, target[0]]);

@@ -3,6 +3,8 @@ import { Composition, CalculateMetadataFunction } from 'remotion';
 import { Explainer } from './compositions/Explainer';
 import { Song } from './compositions/Song';
 import { Skit } from './compositions/Skit';
+import { CharacterSheet } from './compositions/CharacterSheet';
+import { Still } from 'remotion';
 import { FPS, H, W } from './theme';
 import type { VideoProps } from './types';
 
@@ -24,5 +26,6 @@ export const Root: React.FC = () => (
     <Composition id="Explainer" component={Explainer} width={W} height={H} fps={FPS} durationInFrames={90} defaultProps={empty} calculateMetadata={meta} />
     <Composition id="Song" component={Song as React.FC<VideoProps>} width={W} height={H} fps={FPS} durationInFrames={90} defaultProps={empty} calculateMetadata={meta} />
     <Composition id="Skit" component={Skit} width={W} height={H} fps={FPS} durationInFrames={90} defaultProps={empty} calculateMetadata={meta} />
+    <Still id="CharacterSheet" component={CharacterSheet} width={W} height={H} />
   </>
 );
