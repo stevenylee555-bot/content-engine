@@ -21,6 +21,29 @@ export REMOTION_BROWSER=/usr/bin/google-chrome
 
 The first voiced render downloads the Kokoro voice model (about 90 MB) from Hugging Face.
 
+## Set up on the VPS (Ubuntu/Debian)
+
+```bash
+# 1. Tools: Node 22, ffmpeg, git, and Chrome's system libraries
+curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -
+sudo apt-get install -y nodejs ffmpeg git
+sudo apt-get install -y libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 \
+  libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 libpango-1.0-0 libcairo2
+
+# 2. Code (GitHub will ask you to sign in; use a personal access token, never paste it anywhere else)
+git clone https://github.com/stevenylee555-bot/content-engine.git
+cd content-engine
+npm install
+
+# 3. Check the voice model runs fast enough here, and hear the voices
+npm run voice:test            # writes out/voice/am_puck.wav, af_heart.wav, af_bella.wav
+
+# 4. Render the three samples, voiced
+npm run render:samples        # writes out/*.mp4 and review stills in out/<id>/frames/
+```
+
+On `libasound2t64` errors (older Ubuntu), use `libasound2`. If Remotion can't download its headless Chrome, install Chrome and set `REMOTION_BROWSER`. To copy a video to your computer: `scp you@your-vps:content-engine/out/tokens-explainer.mp4 .`
+
 ## Commands
 
 | What | Command |
@@ -29,6 +52,7 @@ The first voiced render downloads the Kokoro voice model (about 90 MB) from Hugg
 | ...with review stills every 4 s | `npm run render -- content/scripts/tokens-explainer.json --frames` |
 | ...without voice (estimated timing) | `npm run render -- content/scripts/tokens-explainer.json --no-voice` |
 | Render all three samples | `npm run render:samples` |
+| Test the voice model's speed, write voice samples | `npm run voice:test` |
 | Character sheet | `npx remotion still src/render/index.ts CharacterSheet out/character-sheet.png` |
 | Preview and scrub compositions in a browser | `npm run studio` |
 | Create the database | `npm run data -- init` |

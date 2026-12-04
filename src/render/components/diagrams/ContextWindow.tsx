@@ -30,7 +30,7 @@ export const ContextWindow: React.FC<Props> = ({ words, size, dur, note }) => {
     <Stage note={note}>
       <div style={{ position: 'relative', width: 920, height: 720 }}>
         {/* messages */}
-        <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: 720, overflow: 'hidden' }}>
+        <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: 660, overflow: 'hidden' }}>
           {words.slice(0, Math.ceil(shown)).map((w, i) => {
             const y = 660 - (Math.min(shown, n) - i) * ROW + (i === whole ? (1 - frac) * 40 : 0) + (offset ? 0 : 0);
             const outside = y < frameTop - 10;

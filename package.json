@@ -11,7 +11,8 @@
     "studio": "remotion studio src/render/index.ts",
     "typecheck": "tsc",
     "test": "vitest run",
-    "data": "tsx src/cli/data.ts"
+    "data": "tsx src/cli/data.ts",
+    "voice:test": "tsx src/cli/voice-test.ts"
   },
   "keywords": [],
   "author": "",

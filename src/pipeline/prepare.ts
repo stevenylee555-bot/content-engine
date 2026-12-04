@@ -125,7 +125,7 @@ export const prepare = async (script: Script, voice?: VoiceProvider, voices: Rec
   }
 
   const last = beats[beats.length - 1].end;
-  const durationInSeconds = script.durationInSeconds ?? +(last + 1.6).toFixed(2);
+  const durationInSeconds = script.durationInSeconds ?? +(last + 2.5).toFixed(2);
   return {
     voiced,
     warnings,
