@@ -1,0 +1,326 @@
+{
+  "id": "next-word-song",
+  "concept": "next-word-prediction",
+  "treatment": "song",
+  "topic": "How AI picks the next word",
+  "footnote": "Odds shown are illustrative, not from a real model.",
+  "audio": "audio/placeholder-song.wav",
+  "bpm": 100,
+  "durationInSeconds": 60,
+  "tags": {
+    "treatment": "song",
+    "hook": "question",
+    "topic": "next-word-prediction",
+    "length": "30-60s",
+    "character": "glitch"
+  },
+  "lyrics": [
+    {
+      "say": "How does it write? Listen up.",
+      "start": 1.2,
+      "end": 4.5,
+      "visual": {
+        "type": "bigtext",
+        "text": "How AI writes",
+        "sub": "one guess at a time"
+      },
+      "pose": "proud"
+    },
+    {
+      "say": "It doesn't write it all at once,",
+      "start": 4.8,
+      "end": 7.05,
+      "visual": {
+        "type": "nextword",
+        "prompt": "Once upon a",
+        "candidates": [
+          {
+            "text": "time",
+            "p": 0.62
+          },
+          {
+            "text": "hill",
+            "p": 0.08
+          },
+          {
+            "text": "dream",
+            "p": 0.06
+          },
+          {
+            "text": "night",
+            "p": 0.05
+          }
+        ],
+        "pick": 0
+      },
+      "pose": "point",
+      "claims": [
+        "nwp-2"
+      ]
+    },
+    {
+      "say": "it guesses what comes next,",
+      "start": 7.2,
+      "end": 9.45,
+      "claims": [
+        "nwp-1"
+      ]
+    },
+    {
+      "say": "one token at a time,",
+      "start": 9.6,
+      "end": 11.85,
+      "visual": {
+        "type": "nextword",
+        "prompt": "Once upon a time",
+        "candidates": [
+          {
+            "text": ",",
+            "p": 0.48
+          },
+          {
+            "text": "there",
+            "p": 0.21
+          },
+          {
+            "text": "in",
+            "p": 0.12
+          },
+          {
+            "text": "a",
+            "p": 0.07
+          }
+        ],
+        "pick": 0
+      },
+      "pose": "point",
+      "claims": [
+        "nwp-2"
+      ]
+    },
+    {
+      "say": "that's how it writes your text.",
+      "start": 12.0,
+      "end": 14.25,
+      "pose": "proud"
+    },
+    {
+      "say": "Predict the odds, pick one,",
+      "start": 14.4,
+      "end": 16.65,
+      "visual": {
+        "type": "bigtext",
+        "text": "Predict → Pick → Add → Repeat",
+        "color": "#4BE38A"
+      },
+      "pose": "proud",
+      "claims": [
+        "nwp-1"
+      ]
+    },
+    {
+      "say": "then add it on the end,",
+      "start": 16.8,
+      "end": 19.05,
+      "claims": [
+        "nwp-2"
+      ]
+    },
+    {
+      "say": "predict the odds, pick one,",
+      "start": 19.2,
+      "end": 21.45
+    },
+    {
+      "say": "and do it all again!",
+      "start": 21.6,
+      "end": 23.85,
+      "pose": "shocked",
+      "claims": [
+        "nwp-2"
+      ]
+    },
+    {
+      "say": "The cat sat on the... what?",
+      "start": 24.0,
+      "end": 26.25,
+      "visual": {
+        "type": "nextword",
+        "prompt": "The cat sat on the",
+        "candidates": [
+          {
+            "text": "mat",
+            "p": 0.41
+          },
+          {
+            "text": "floor",
+            "p": 0.22
+          },
+          {
+            "text": "couch",
+            "p": 0.14
+          },
+          {
+            "text": "bed",
+            "p": 0.09
+          }
+        ],
+        "pick": 0
+      },
+      "pose": "point"
+    },
+    {
+      "say": "It gives each word some odds,",
+      "start": 26.4,
+      "end": 28.65,
+      "claims": [
+        "nwp-1"
+      ]
+    },
+    {
+      "say": "the likely ones win most,",
+      "start": 28.8,
+      "end": 31.05,
+      "visual": {
+        "type": "nextword",
+        "prompt": "The cat sat on the",
+        "candidates": [
+          {
+            "text": "mat",
+            "p": 0.41
+          },
+          {
+            "text": "floor",
+            "p": 0.22
+          },
+          {
+            "text": "couch",
+            "p": 0.14
+          },
+          {
+            "text": "bed",
+            "p": 0.09
+          }
+        ],
+        "pick": 1
+      },
+      "pose": "shrug",
+      "claims": [
+        "nwp-3"
+      ]
+    },
+    {
+      "say": "but sometimes it rolls the long shot.",
+      "start": 31.2,
+      "end": 33.45,
+      "pose": "shrug",
+      "claims": [
+        "nwp-3"
+      ]
+    },
+    {
+      "say": "Predict the odds, pick one,",
+      "start": 33.6,
+      "end": 35.85,
+      "visual": {
+        "type": "nextword",
+        "prompt": "The cat sat on the floor",
+        "candidates": [
+          {
+            "text": "and",
+            "p": 0.31
+          },
+          {
+            "text": ".",
+            "p": 0.27
+          },
+          {
+            "text": ",",
+            "p": 0.18
+          },
+          {
+            "text": "while",
+            "p": 0.06
+          }
+        ],
+        "pick": 0
+      },
+      "pose": "proud",
+      "claims": [
+        "nwp-1"
+      ]
+    },
+    {
+      "say": "then add it on the end,",
+      "start": 36.0,
+      "end": 38.25,
+      "claims": [
+        "nwp-2"
+      ]
+    },
+    {
+      "say": "predict the odds, pick one,",
+      "start": 38.4,
+      "end": 40.65
+    },
+    {
+      "say": "and do it all again!",
+      "start": 40.8,
+      "end": 43.05,
+      "pose": "shocked"
+    },
+    {
+      "say": "So when it sounds so sure,",
+      "start": 43.2,
+      "end": 45.45,
+      "visual": {
+        "type": "bigtext",
+        "text": "Sounds sure.",
+        "sub": "Still guessing, one token at a time."
+      },
+      "pose": "shrug"
+    },
+    {
+      "say": "remember how it's made:",
+      "start": 45.6,
+      "end": 47.85
+    },
+    {
+      "say": "a chain of little guesses,",
+      "start": 48.0,
+      "end": 50.25,
+      "pose": "point",
+      "claims": [
+        "nwp-2"
+      ]
+    },
+    {
+      "say": "each one a choice it made.",
+      "start": 50.4,
+      "end": 52.65,
+      "pose": "proud"
+    },
+    {
+      "say": "Predict the odds, pick one,",
+      "start": 52.8,
+      "end": 55.05,
+      "visual": {
+        "type": "bigtext",
+        "text": "Predict → Pick → Add → Repeat",
+        "color": "#4BE38A"
+      },
+      "pose": "proud"
+    },
+    {
+      "say": "and do it all again!",
+      "start": 55.2,
+      "end": 57.45,
+      "visual": {
+        "type": "bigtext",
+        "text": "Follow for more AI, explained",
+        "color": "#3EC1FF"
+      },
+      "pose": "shocked"
+    }
+  ]
+}

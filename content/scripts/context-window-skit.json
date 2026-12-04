@@ -1,0 +1,149 @@
+{
+  "id": "context-window-skit",
+  "concept": "context-window",
+  "treatment": "skit",
+  "topic": "What is a context window?",
+  "tags": {
+    "treatment": "skit",
+    "hook": "character-mistake",
+    "topic": "context-window",
+    "length": "30-60s",
+    "character": "glitch-and-dot"
+  },
+  "beats": [
+    {
+      "speaker": "glitch",
+      "say": "I remember everything you have ever told me. Perfect memory.",
+      "pose": "proud",
+      "visual": {
+        "type": "bigtext",
+        "text": "\"I remember everything.\"",
+        "sub": "— Glitch, confidently"
+      }
+    },
+    {
+      "speaker": "dot",
+      "say": "Cool. What was the very first thing I said?",
+      "pose": "shrug"
+    },
+    {
+      "speaker": "glitch",
+      "say": "Easy. You said... hi?",
+      "pose": "shrug",
+      "visual": {
+        "type": "bigtext",
+        "text": "\"...hi?\"",
+        "color": "#FF5C8A"
+      }
+    },
+    {
+      "speaker": "dot",
+      "say": "I told you my name.",
+      "pose": "shrug"
+    },
+    {
+      "speaker": "glitch",
+      "say": "Okay. Confession. I don't have a memory. I have a context window.",
+      "pose": "shocked",
+      "claims": [
+        "cw-1"
+      ],
+      "visual": {
+        "type": "bigtext",
+        "text": "Context window",
+        "sub": "everything the model can see right now",
+        "color": "#FFD23F"
+      }
+    },
+    {
+      "speaker": "glitch",
+      "say": "It's everything I can see while I answer. Your messages, my replies, all counted in tokens.",
+      "pose": "point",
+      "claims": [
+        "cw-1",
+        "cw-2"
+      ],
+      "visual": {
+        "type": "window",
+        "size": 4,
+        "words": [
+          "hey, I'm Dot 👋",
+          "hi Dot!",
+          "fav snack?",
+          "pretzels.",
+          "explain tokens",
+          "chunks of text",
+          "and numbers?",
+          "token IDs!",
+          "what's my name?"
+        ],
+        "note": "Toy example: a real window holds far more than four messages."
+      }
+    },
+    {
+      "speaker": "glitch",
+      "say": "When the chat gets longer than the window, the oldest stuff slides out of view. I literally can't see it.",
+      "pose": "shrug",
+      "claims": [
+        "cw-5"
+      ]
+    },
+    {
+      "speaker": "dot",
+      "say": "So how big is yours?",
+      "pose": "idle"
+    },
+    {
+      "speaker": "glitch",
+      "say": "Some models today can hold a million tokens. That's around five hundred fifty five thousand words.",
+      "pose": "proud",
+      "claims": [
+        "cw-3"
+      ],
+      "visual": {
+        "type": "stat",
+        "value": "1,000,000",
+        "label": "tokens",
+        "sub": "≈ 555,000 words in one window"
+      }
+    },
+    {
+      "speaker": "glitch",
+      "say": "But the fuller it gets, the more details I can miss.",
+      "pose": "shrug",
+      "claims": [
+        "cw-4"
+      ],
+      "visual": {
+        "type": "bigtext",
+        "text": "Fuller window, fuzzier answers",
+        "sub": "it's called context rot"
+      }
+    },
+    {
+      "speaker": "dot",
+      "say": "So. What's my name?",
+      "pose": "shrug",
+      "visual": {
+        "type": "bigtext",
+        "text": "\"What's my name?\"",
+        "color": "#FF5C8A"
+      }
+    },
+    {
+      "speaker": "glitch",
+      "say": "Could you maybe... scroll up?",
+      "pose": "shocked"
+    },
+    {
+      "speaker": "dot",
+      "say": "Unbelievable.",
+      "pose": "shrug",
+      "visual": {
+        "type": "bigtext",
+        "text": "Follow for more AI, explained",
+        "color": "#3EC1FF"
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "next-word-prediction",
+  "title": "How a model predicts the next word",
+  "difficulty": 1,
+  "status": "scripted",
+  "claims": [
+    {
+      "id": "nwp-1",
+      "claim": "A language model takes the text so far and returns a probability for every possible next token.",
+      "source": "https://huggingface.co/docs/transformers/v4.44.2/llm_tutorial",
+      "quote": "takes a sequence of text tokens as input and returns the probability distribution for the next token",
+      "status": "verified",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "nwp-2",
+      "claim": "It picks one token, adds it to the text and repeats, one token at a time, until it decides to stop or hits a length limit.",
+      "source": "https://huggingface.co/docs/transformers/v4.44.2/llm_tutorial",
+      "quote": "iteratively selects the next token from a probability distribution ... repeated iteratively until some stopping condition is reached",
+      "status": "verified",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "nwp-3",
+      "claim": "The likeliest token does not always win: the pick is often sampled from the odds.",
+      "source": "https://huggingface.co/docs/transformers/v4.44.2/llm_tutorial",
+      "quote": "creative tasks like chatbots or writing an essay benefit from sampling ... Enable sampling with do_sample=True",
+      "status": "verified",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "nwp-4",
+      "claim": "The percentages shown on screen are illustrative, not real model output.",
+      "source": "self",
+      "quote": "Disclosed on screen as 'odds shown are illustrative'.",
+      "status": "verified",
+      "checked": "2026-12-04"
+    }
+  ]
+}

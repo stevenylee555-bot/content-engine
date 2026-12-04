@@ -1,0 +1,48 @@
+{
+  "id": "context-window",
+  "title": "What a context window is",
+  "difficulty": 1,
+  "status": "scripted",
+  "claims": [
+    {
+      "id": "cw-1",
+      "claim": "A context window is all the text a model can look at while writing a response, including the response itself: its working memory.",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+      "quote": "all the text a language model can reference when generating a response, including the response itself ... a 'working memory' for the model",
+      "status": "verified",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "cw-2",
+      "claim": "The context window is measured in tokens, and everything in the conversation counts toward it.",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+      "quote": "Everything in the request counts toward the context window ... The output Claude generates for the turn ... counts too.",
+      "status": "verified",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "cw-3",
+      "claim": "Some current models have context windows of one million tokens, roughly 555,000 words.",
+      "source": "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "quote": "1M tokens is roughly 555k words or 2.5M Unicode characters on the current tokenizer",
+      "status": "verified",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "cw-4",
+      "claim": "As the context fills up, accuracy and recall can get worse ('context rot').",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+      "quote": "As token count grows, accuracy and recall degrade, a phenomenon known as context rot.",
+      "status": "verified",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "cw-5",
+      "claim": "Text outside the context window is not visible to the model when it answers.",
+      "source": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+      "quote": "Follows from the definition in cw-1: the window is all the text the model can reference.",
+      "status": "verified",
+      "checked": "2026-12-04"
+    }
+  ]
+}

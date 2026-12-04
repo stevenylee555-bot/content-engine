@@ -1,0 +1,19 @@
+{
+  "id": "tokens-explainer",
+  "concept": "tokens",
+  "treatment": "explainer",
+  "topic": "What is a token?",
+  "tags": { "treatment": "explainer", "hook": "contrarian-claim", "topic": "tokens", "length": "30-60s", "character": "glitch" },
+  "beats": [
+    { "say": "AI can't read. Not one single word.", "pose": "point", "visual": { "type": "bigtext", "text": "AI can't read words.", "sub": "So what is it reading?" } },
+    { "say": "So what is it actually reading? Watch this sentence.", "pose": "idle", "visual": { "type": "tokens", "text": "Tokenization is lowkey unhinged!", "show": "plain" } },
+    { "say": "Before the model sees it, a tokenizer chops it into chunks called tokens.", "pose": "point", "claims": ["tok-1"], "visual": { "type": "tokens", "text": "Tokenization is lowkey unhinged!", "show": "split", "note": "Split shown: o200k tokenizer. Every model splits a little differently." } },
+    { "say": "Some tokens are whole words. Some are pieces, like un, hing, ed. Spaces and punctuation get packed in too.", "pose": "shrug", "claims": ["tok-1", "tok-5"] },
+    { "say": "Then every token gets swapped for a number.", "pose": "point", "claims": ["tok-2"], "visual": { "type": "tokens", "text": "Tokenization is lowkey unhinged!", "show": "ids", "note": "Real token IDs from the o200k tokenizer." } },
+    { "say": "And this list of numbers is all the model ever gets. No letters. Just numbers.", "pose": "shocked", "claims": ["tok-2"], "visual": { "type": "tokens", "text": "Tokenization is lowkey unhinged!", "show": "numbers" } },
+    { "say": "Rule of thumb for English: one token is about four characters, or three quarters of a word.", "pose": "proud", "claims": ["tok-3"], "visual": { "type": "bigtext", "text": "1 token ≈ 4 characters", "sub": "≈ ¾ of an English word", "color": "#FFD23F" } },
+    { "say": "That's why AI companies charge you per token, not per word.", "pose": "point", "claims": ["tok-4"], "visual": { "type": "stat", "value": "1,000,000", "label": "tokens", "sub": "the unit AI pricing is quoted in" } },
+    { "say": "So next time a chatbot answers you, remember: it read numbers, and it wrote numbers back.", "pose": "proud", "claims": ["tok-2"], "visual": { "type": "bigtext", "text": "Words in. Numbers inside. Words out." } },
+    { "say": "Follow, and next time I'll show you how it picks the next one.", "pose": "point", "visual": { "type": "bigtext", "text": "Next: how it picks the next word", "color": "#3EC1FF" } }
+  ]
+}
